@@ -1,0 +1,11 @@
+Globals - NO window !!!!
+
+__dirname  = path to current directory
+__filename = file name
+require    = function to use module {commonjs}
+module     = into about current module {file}
+process    = into about env where the program is being executed
+
+CommonJS = every file is module (by default)
+//Every file in node is a module
+Modules = Escapsulated Code (only share minium)
